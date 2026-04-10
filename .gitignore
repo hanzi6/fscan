@@ -1,0 +1,29 @@
+# 备份目录
+backup_*/
+
+# 临时文件
+*.json.gz
+*.log
+
+# Go编译文件
+*.exe
+*.dll
+*.so
+*.dylib
+fscan.exe
+
+# Go测试文件
+*.test
+
+# Go依赖
+vendor/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
